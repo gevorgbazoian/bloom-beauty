@@ -1,0 +1,42 @@
+/* variables.css */
+:root {
+  /* Color Palette - Premium Warm Luxury */
+  --bg-primary: #FAF9F6;      /* Alabaster / Warm Ivory */
+  --bg-secondary: #F5EFEB;    /* Soft Cream / Linen */
+  --bg-tertiary: #EAE3DC;     /* Muted Sand */
+  --bg-card: #FFFFFF;         /* Pure White */
+  --bg-dark: #1E1A17;         /* Deep Espresso */
+  
+  --text-primary: #2C2623;    /* Espresso Dark */
+  --text-secondary: #6B5E59;  /* Muted Taupe */
+  --text-light: #FAF9F6;      /* Off-white */
+  --text-muted: #9E8F8A;      /* Warm Gray */
+  
+  --primary: #B76E79;         /* Rose Gold */
+  --primary-light: #E4B5B9;   /* Pastel Blush */
+  --primary-dark: #8E4C56;    /* Deep Dusty Rose */
+  --accent: #D4AF37;          /* Classic Gold */
+  --accent-light: #EED790;    /* Soft Champagne */
+  
+  --glass-bg: rgba(255, 255, 255, 0.75);
+  --glass-bg-dark: rgba(30, 26, 23, 0.85);
+  --glass-border: rgba(183, 110, 121, 0.15);
+  --glass-shadow: 0 8px 32px 0 rgba(142, 76, 86, 0.08);
+
+  /* Typography */
+  --font-serif: 'Playfair Display', 'Cormorant Garamond', Georgia, serif;
+  --font-sans: 'Montserrat', 'Inter', system-ui, -apple-system, sans-serif;
+  
+  /* Layout & Spacing */
+  --header-height: 80px;
+  --container-max-width: 1280px;
+  --border-radius-sm: 4px;
+  --border-radius-md: 12px;
+  --border-radius-lg: 24px;
+  --border-radius-full: 9999px;
+  
+  /* Transitions */
+  --transition-smooth: all 0.4s cubic-bezier(0.25, 1, 0.5, 1);
+  --transition-fast: all 0.2s ease;
+  --transition-bounce: all 0.6s cubic-bezier(0.34, 1.56, 0.64, 1);
+}
